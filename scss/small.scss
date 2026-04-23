@@ -1,0 +1,251 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: $font-family-base;
+  background: $color-bg;
+  color: $color-text;
+  line-height: 1.55;
+  min-width: 320px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  background: $color-text;
+  color: $color-surface;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.35rem;
+  z-index: 1000;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: $color-surface;
+  border-bottom: 1px solid $color-border;
+}
+
+.header-inner {
+  max-width: $max-width;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.brand img {
+  width: 68px;
+  height: auto;
+}
+
+.company-name {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.nav-toggle {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.25rem;
+  width: 2.5rem;
+  height: 2.25rem;
+  border: 1px solid $color-border;
+  border-radius: 0.4rem;
+  background: $color-surface;
+}
+
+.nav-toggle span {
+  width: 1.35rem;
+  height: 2px;
+  background: $color-text;
+  margin: 0 auto;
+}
+
+.site-nav {
+  display: none;
+  border-top: 1px solid $color-border;
+  background: $color-surface;
+}
+
+.site-nav.is-open {
+  display: block;
+}
+
+.site-nav ul {
+  list-style: none;
+}
+
+.site-nav a {
+  display: block;
+  padding: 0.95rem 1rem;
+  text-decoration: none;
+  color: $color-text;
+  font-weight: 500;
+  border-bottom: 1px solid $color-border;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible {
+  background: #eff6ff;
+}
+
+.site-nav a.is-current {
+  color: $color-primary-strong;
+  font-weight: 700;
+  border-left: 0.25rem solid $color-primary-strong;
+  padding-left: 0.75rem;
+}
+
+.hero {
+  position: relative;
+  isolation: isolate;
+}
+
+.hero h1 {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 2;
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  color: #f9fafb;
+}
+
+.hero-video {
+  width: 100%;
+  height: min(68vw, 500px);
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  max-width: 15rem;
+  padding: 0.9rem;
+  background: rgba(17, 24, 39, 0.78);
+  color: #f9fafb;
+  border-radius: 0.6rem;
+}
+
+.hero-overlay .eyebrow {
+  margin: 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #bfdbfe;
+}
+
+.hero-overlay p {
+  margin: 0.35rem 0 0;
+}
+
+.section-wrap {
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: 2.2rem 1rem;
+}
+
+h2 {
+  text-align: center;
+  margin: 0 0 1.4rem;
+  font-size: clamp(1.4rem, 2vw, 2rem);
+}
+
+.card-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.service-card {
+  background: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: 0.9rem;
+  box-shadow: $shadow-subtle;
+  overflow: hidden;
+}
+
+.service-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.service-card h3 {
+  margin: 1rem 1rem 0.5rem;
+}
+
+.service-card ul {
+  margin: 0 1.3rem 1.2rem;
+  padding-left: 1rem;
+}
+
+.logo-grid {
+  display: grid;
+  gap: 0.9rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.logo-grid img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: 0.75rem;
+  padding: 0.8rem;
+}
+
+.site-footer {
+  background: #e5e7eb;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.location-grid {
+  max-width: $max-width;
+  margin: 0 auto 1.2rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.location-card {
+  background: $color-surface;
+  border-radius: 0.75rem;
+  border: 1px solid $color-border;
+  padding: 1rem;
+}
+
+.location-card h3 {
+  margin: 0 0 0.2rem;
+}
+
+.indented-address {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.site-footer a {
+  color: $color-primary-strong;
+  font-weight: 600;
+}

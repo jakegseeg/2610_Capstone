@@ -1,0 +1,59 @@
+.header-inner {
+  padding: 0.9rem 1.25rem;
+}
+
+.nav-toggle {
+  display: none;
+}
+
+.site-header {
+  border-bottom: none;
+}
+
+.site-nav {
+  display: block;
+  border-top: 1px solid $color-border;
+  border-bottom: 1px solid $color-border;
+}
+
+.site-nav ul {
+  max-width: $max-width;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0 1rem;
+}
+
+.site-nav a {
+  border-bottom: none;
+  border-radius: 0.45rem;
+}
+
+.site-nav a.is-current {
+  border-left: none;
+  background: #dbeafe;
+  padding-left: 1rem;
+}
+
+.hero-video {
+  height: min(55vw, 640px);
+}
+
+.hero-overlay {
+  top: auto;
+  bottom: 1.25rem;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  max-width: 34rem;
+  width: calc(100% - 3rem);
+}
+
+.card-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.location-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}

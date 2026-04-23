@@ -1,0 +1,28 @@
+.site-nav.is-open {
+  width: min(22rem, 84vw);
+  margin-left: auto;
+  border-left: 1px solid $color-border;
+}
+
+.hero h1 {
+  left: 1.5rem;
+}
+
+.hero-overlay {
+  left: 1.5rem;
+  right: auto;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.card-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.logo-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.location-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}

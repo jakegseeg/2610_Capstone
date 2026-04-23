@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Capstone Central offers practical branding, design, development, and marketing support for growing teams."
+    />
+    <title>Capstone Central | Capstone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#home" class="brand" aria-label="Capstone Central home">
+          <img
+            src="assets/logo/logo-1x.webp"
+            srcset="
+              assets/logo/logo-1x.webp 1x,
+              assets/logo/logo-2x.webp 2x,
+              assets/logo/logo-3x.webp 3x
+            "
+            alt="Capstone Central logo"
+            width="68"
+            height="75"
+          />
+          <span class="company-name">Capstone Central</span>
+        </a>
+
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-controls="site-nav"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#home" class="is-current">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#clients">Clients</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section id="home" class="hero">
+        <h1>Student Led Design</h1>
+        <video
+          class="hero-video"
+          src="herovideo.mp4"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          aria-label="Looping abstract hero video"
+        ></video>
+        <div class="hero-overlay">
+          <p class="eyebrow">Build Better</p>
+          <p>
+            We help student-led teams design, launch, and scale polished digital
+            experiences.
+          </p>
+        </div>
+      </section>
+
+      <section id="services" class="services section-wrap">
+        <h2>How We Can Help</h2>
+        <div class="card-grid">
+          <article class="service-card">
+            <img
+              src="help/help-branding.webp"
+              alt="Brand strategy workshop"
+              loading="lazy"
+            />
+            <h3>Branding</h3>
+            <ul>
+              <li>Identity direction and voice alignment</li>
+              <li>Positioning support for target audiences</li>
+              <li>Consistent visual and messaging systems</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <img
+              src="help/help-design.webp"
+              alt="Design process with wireframes"
+              loading="lazy"
+            />
+            <h3>Design</h3>
+            <ul>
+              <li>High-fidelity interfaces with clear hierarchy</li>
+              <li>Mobile-first component-driven layouts</li>
+              <li>Accessible color and typography choices</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <img
+              src="help/help-development.webp"
+              alt="Web development on desktop setup"
+              loading="lazy"
+            />
+            <h3>Development</h3>
+            <ul>
+              <li>Responsive implementation from 320px to 1600px</li>
+              <li>Performance-focused front-end architecture</li>
+              <li>Standards-compliant, maintainable code</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <img
+              src="help/help-marketing.webp"
+              alt="Marketing planning board"
+              loading="lazy"
+            />
+            <h3>Marketing</h3>
+            <ul>
+              <li>Campaign plans tied to measurable outcomes</li>
+              <li>Organic growth and conversion optimization</li>
+              <li>Channel strategy built for lean teams</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="clients" class="clients section-wrap">
+        <h2>Trusted by Our Clients</h2>
+        <div class="logo-grid" aria-label="Client logos">
+          <img src="clients/client-A.webp" alt="Client A logo" loading="lazy" />
+          <img src="clients/client-B.webp" alt="Client B logo" loading="lazy" />
+          <img src="clients/client-C.webp" alt="Client C logo" loading="lazy" />
+          <img src="clients/client-D.webp" alt="Client D logo" loading="lazy" />
+          <img src="clients/client-E.webp" alt="Client E logo" loading="lazy" />
+          <img src="clients/client-F.webp" alt="Client F logo" loading="lazy" />
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div class="location-grid">
+        <article class="location-card">
+          <h3>Capstone Central</h3>
+          <p class="indented-address">
+            155 North Main Street<br />
+            Logan, UT 84321
+          </p>
+        </article>
+        <article class="location-card">
+          <h3>Capstone Central</h3>
+          <p class="indented-address">
+            200 West Temple Ave<br />
+            Salt Lake City, UT 84101
+          </p>
+        </article>
+        <article class="location-card">
+          <h3>Capstone Central</h3>
+          <p class="indented-address">
+            88 East Innovation Drive<br />
+            Provo, UT 84604
+          </p>
+        </article>
+      </div>
+      <p><a href="tel:+14355551234">(435) 555-1234</a></p>
+      <p>&copy; <span id="year"></span> Jake Seegmiller &bullet; Capstone Co</p>
+    </footer>
+  </body>
+</html>
